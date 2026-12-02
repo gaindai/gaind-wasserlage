@@ -1,5 +1,5 @@
 {
-  "abgerufen_am": "2026-11-30",
+  "abgerufen_am": "2026-12-02",
   "umkreis_km": 60,
   "mittelpunkt": "Koblenz",
   "stationen": [
@@ -124,7 +124,7 @@
       "trend_eigen": null,
       "messwert": 0.003,
       "einheit": "m³/s",
-      "gemessen_am": "2026-11-29",
+      "gemessen_am": "2026-11-30",
       "tiefe_unter_gelaende": null,
       "ezg_km2": 10,
       "rekord_wert": 0.0,
@@ -133,7 +133,6 @@
       "betreiber": "LfU RP",
       "url": "https://geodaten-wasser.rlp-umwelt.de/wasserstand/2572050000/hauptwerte",
       "reihe": [
-        0.002,
         0.002,
         0.002,
         0.002,
@@ -162,6 +161,7 @@
         0.003,
         0.003,
         0.003,
+        0.003,
         0.003
       ]
     },
@@ -176,9 +176,9 @@
       "klasse": "NIEDRIG",
       "trend": "FALLEND",
       "trend_eigen": null,
-      "messwert": 0.617,
+      "messwert": 0.632,
       "einheit": "m³/s",
-      "gemessen_am": "2026-11-29",
+      "gemessen_am": "2026-11-30",
       "tiefe_unter_gelaende": null,
       "ezg_km2": 215,
       "rekord_wert": 0.084,
@@ -187,7 +187,6 @@
       "betreiber": "LfU RP",
       "url": "https://geodaten-wasser.rlp-umwelt.de/wasserstand/2589030600/hauptwerte",
       "reihe": [
-        0.402,
         0.375,
         0.349,
         0.357,
@@ -216,7 +215,8 @@
         0.844,
         0.746,
         0.68,
-        0.617
+        0.617,
+        0.632
       ]
     },
     {
@@ -230,9 +230,9 @@
       "klasse": "NIEDRIG",
       "trend": "FALLEND",
       "trend_eigen": null,
-      "messwert": 0.771,
+      "messwert": 0.759,
       "einheit": "m³/s",
-      "gemessen_am": "2026-11-29",
+      "gemessen_am": "2026-11-30",
       "tiefe_unter_gelaende": null,
       "ezg_km2": 176,
       "rekord_wert": 0.064,
@@ -241,7 +241,6 @@
       "betreiber": "LfU RP",
       "url": "https://geodaten-wasser.rlp-umwelt.de/wasserstand/2716060000/hauptwerte",
       "reihe": [
-        0.53,
         0.497,
         0.455,
         0.447,
@@ -270,7 +269,8 @@
         1.06,
         0.926,
         0.805,
-        0.771
+        0.771,
+        0.759
       ]
     },
     {
@@ -284,9 +284,9 @@
       "klasse": "NIEDRIG",
       "trend": "FALLEND",
       "trend_eigen": null,
-      "messwert": 124.73,
+      "messwert": 117.74,
       "einheit": "m³/s",
-      "gemessen_am": "2026-11-29",
+      "gemessen_am": "2026-11-30",
       "tiefe_unter_gelaende": null,
       "ezg_km2": 27088,
       "rekord_wert": 29.0,
@@ -295,9 +295,6 @@
       "betreiber": "WSA Mosel-Saar-Lahn",
       "url": "https://www.pegelonline.wsv.de/gast/start",
       "reihe": [
-        76.69,
-        65.67,
-        64.66,
         55.07,
         61.03,
         54.615,
@@ -324,7 +321,10 @@
         295.615,
         243.498,
         191.184,
-        124.73
+        160.24,
+        138.73,
+        124.73,
+        117.74
       ]
     },
     {
@@ -340,7 +340,7 @@
       "trend_eigen": null,
       "messwert": 0.167,
       "einheit": "m³/s",
-      "gemessen_am": "2026-11-29",
+      "gemessen_am": "2026-11-30",
       "tiefe_unter_gelaende": null,
       "ezg_km2": 170,
       "rekord_wert": 0.006,
@@ -349,7 +349,6 @@
       "betreiber": "HLNUG",
       "url": "https://www.hlnug.de/static/pegel/wiskiweb3/webpublic/#/overview/Wasserstand/station/42104/Pfaffental/Wasserstand?period=P7D",
       "reihe": [
-        0.129,
         0.102,
         0.094,
         0.095,
@@ -378,6 +377,7 @@
         0.238,
         0.212,
         0.252,
+        0.167,
         0.167
       ]
     },
@@ -392,9 +392,9 @@
       "klasse": "NIEDRIG",
       "trend": "FALLEND",
       "trend_eigen": null,
-      "messwert": 0.157,
+      "messwert": 0.146,
       "einheit": "m³/s",
-      "gemessen_am": "2026-11-29",
+      "gemessen_am": "2026-11-30",
       "tiefe_unter_gelaende": null,
       "ezg_km2": 59,
       "rekord_wert": 0.005,
@@ -403,7 +403,6 @@
       "betreiber": "LfU RP",
       "url": "https://geodaten-wasser.rlp-umwelt.de/wasserstand/2692040200/hauptwerte",
       "reihe": [
-        0.076,
         0.072,
         0.066,
         0.063,
@@ -432,7 +431,8 @@
         0.264,
         0.216,
         0.173,
-        0.157
+        0.157,
+        0.146
       ]
     },
     {
@@ -446,9 +446,9 @@
       "klasse": "NIEDRIG",
       "trend": "FALLEND",
       "trend_eigen": null,
-      "messwert": 0.558,
+      "messwert": 0.576,
       "einheit": "m³/s",
-      "gemessen_am": "2026-11-29",
+      "gemessen_am": "2026-11-30",
       "tiefe_unter_gelaende": null,
       "ezg_km2": 305,
       "rekord_wert": 0.09,
@@ -457,7 +457,6 @@
       "betreiber": "HLNUG",
       "url": "https://www.hlnug.de/static/pegel/wiskiweb3/webpublic/#/overview/Wasserstand/station/42545/Niederbrechen/Wasserstand?period=P7D",
       "reihe": [
-        0.41,
         0.396,
         0.401,
         0.408,
@@ -486,7 +485,8 @@
         0.664,
         0.613,
         0.578,
-        0.558
+        0.558,
+        0.576
       ]
     },
     {
@@ -500,9 +500,9 @@
       "klasse": "NIEDRIG",
       "trend": "FALLEND",
       "trend_eigen": null,
-      "messwert": 0.132,
+      "messwert": 0.118,
       "einheit": "m³/s",
-      "gemessen_am": "2026-11-29",
+      "gemessen_am": "2026-11-30",
       "tiefe_unter_gelaende": null,
       "ezg_km2": 42,
       "rekord_wert": 0.002,
@@ -511,7 +511,6 @@
       "betreiber": "LfU RP",
       "url": "https://geodaten-wasser.rlp-umwelt.de/wasserstand/2678020100/hauptwerte",
       "reihe": [
-        0.096,
         0.028,
         0.028,
         0.031,
@@ -540,7 +539,8 @@
         0.242,
         0.197,
         0.17,
-        0.132
+        0.132,
+        0.118
       ]
     },
     {
@@ -554,9 +554,9 @@
       "klasse": "NIEDRIG",
       "trend": "FALLEND",
       "trend_eigen": null,
-      "messwert": 13.819,
+      "messwert": 13.368,
       "einheit": "m³/s",
-      "gemessen_am": "2026-11-29",
+      "gemessen_am": "2026-11-30",
       "tiefe_unter_gelaende": null,
       "ezg_km2": 3571,
       "rekord_wert": 2.0,
@@ -565,7 +565,6 @@
       "betreiber": "WSA Mosel-Saar-Lahn",
       "url": "https://www.pegelonline.wsv.de/gast/start",
       "reihe": [
-        8.948,
         8.046,
         7.806,
         7.974,
@@ -594,7 +593,8 @@
         21.342,
         18.196,
         15.703,
-        13.819
+        13.819,
+        13.368
       ]
     },
     {
@@ -608,9 +608,9 @@
       "klasse": "KEIN_NIEDRIGWASSER",
       "trend": "FALLEND",
       "trend_eigen": null,
-      "messwert": 1446.08,
+      "messwert": 1327.373,
       "einheit": "m³/s",
-      "gemessen_am": "2026-11-29",
+      "gemessen_am": "2026-11-30",
       "tiefe_unter_gelaende": null,
       "ezg_km2": 139549,
       "rekord_wert": 593.0,
@@ -619,7 +619,6 @@
       "betreiber": "WSA Rhein",
       "url": "https://www.pegelonline.wsv.de/gast/start",
       "reihe": [
-        681.959,
         631.672,
         612.579,
         583.444,
@@ -648,7 +647,8 @@
         1984.588,
         1781.815,
         1578.078,
-        1446.08
+        1446.08,
+        1327.373
       ]
     },
     {
@@ -662,9 +662,9 @@
       "klasse": "KEIN_NIEDRIGWASSER",
       "trend": "FALLEND",
       "trend_eigen": null,
-      "messwert": 1219.668,
+      "messwert": 1119.258,
       "einheit": "m³/s",
-      "gemessen_am": "2026-11-29",
+      "gemessen_am": "2026-11-30",
       "tiefe_unter_gelaende": null,
       "ezg_km2": 103488,
       "rekord_wert": 25,
@@ -673,7 +673,6 @@
       "betreiber": "WSA Rhein",
       "url": "https://www.pegelonline.wsv.de/gast/start",
       "reihe": [
-        573.11,
         535.433,
         517.634,
         513.321,
@@ -702,7 +701,8 @@
         1662.595,
         1463.104,
         1337.345,
-        1219.668
+        1219.668,
+        1119.258
       ]
     },
     {
@@ -716,9 +716,9 @@
       "klasse": "KEIN_NIEDRIGWASSER",
       "trend": "FALLEND",
       "trend_eigen": null,
-      "messwert": 2.55,
+      "messwert": 2.38,
       "einheit": "m³/s",
-      "gemessen_am": "2026-11-29",
+      "gemessen_am": "2026-11-30",
       "tiefe_unter_gelaende": null,
       "ezg_km2": 747,
       "rekord_wert": 0.292,
@@ -727,7 +727,6 @@
       "betreiber": "LfU RP",
       "url": "https://geodaten-wasser.rlp-umwelt.de/wasserstand/2718040300/hauptwerte",
       "reihe": [
-        1.57,
         1.45,
         1.41,
         1.4,
@@ -756,7 +755,8 @@
         4.02,
         3.35,
         2.8,
-        2.55
+        2.55,
+        2.38
       ]
     },
     {
@@ -770,9 +770,9 @@
       "klasse": "KEIN_NIEDRIGWASSER",
       "trend": "FALLEND",
       "trend_eigen": null,
-      "messwert": 1484.334,
+      "messwert": 1365.521,
       "einheit": "m³/s",
-      "gemessen_am": "2026-11-29",
+      "gemessen_am": "2026-11-30",
       "tiefe_unter_gelaende": null,
       "ezg_km2": 140901,
       "rekord_wert": 622.0,
@@ -781,7 +781,6 @@
       "betreiber": "WSA Rhein",
       "url": "https://www.pegelonline.wsv.de/gast/start",
       "reihe": [
-        689.339,
         652.521,
         622.136,
         602.529,
@@ -810,7 +809,8 @@
         2000.019,
         1837.833,
         1623.697,
-        1484.334
+        1484.334,
+        1365.521
       ]
     },
     {
@@ -889,8 +889,6 @@
       "betreiber": "HLNUG",
       "url": "https://www.hlnug.de/messwerte/datenportal/messstelle/4/10/7678",
       "reihe": [
-        302.78,
-        302.78,
         302.79,
         302.8,
         302.92,
@@ -919,6 +917,60 @@
       ]
     },
     {
+      "nummer": "DESM_DENW2725910000100",
+      "name": "Eitorf (Sieg)",
+      "messgroesse": "Abfluss",
+      "gewaesser": "Sieg",
+      "raum": "Sieg",
+      "kernraum": false,
+      "entfernung_km": 48,
+      "klasse": "NIEDRIG",
+      "trend": "FALLEND",
+      "trend_eigen": null,
+      "messwert": 11.914,
+      "einheit": "m³/s",
+      "gemessen_am": "2026-11-30",
+      "tiefe_unter_gelaende": null,
+      "ezg_km2": 1468,
+      "rekord_wert": null,
+      "rekord_art": null,
+      "rekord_datum": null,
+      "betreiber": "LANUV NRW",
+      "url": "http://luadb.lds.nrw.de/LUA/hygon/pegel.php",
+      "reihe": [
+        7.601,
+        6.842,
+        6.227,
+        5.605,
+        5.203,
+        4.907,
+        4.654,
+        4.459,
+        4.18,
+        3.955,
+        4.418,
+        7.358,
+        6.811,
+        5.372,
+        4.664,
+        5.335,
+        17.111,
+        74.559,
+        76.903,
+        118.197,
+        152.226,
+        88.591,
+        54.537,
+        37.204,
+        28.185,
+        22.543,
+        18.349,
+        15.085,
+        13.123,
+        11.914
+      ]
+    },
+    {
       "nummer": "DESM_DENW2726900000100",
       "name": "Broel (Bröl)",
       "messgroesse": "Abfluss",
@@ -929,9 +981,9 @@
       "klasse": "NIEDRIG",
       "trend": "FALLEND",
       "trend_eigen": null,
-      "messwert": 1.842,
+      "messwert": 1.795,
       "einheit": "m³/s",
-      "gemessen_am": "2026-11-29",
+      "gemessen_am": "2026-11-30",
       "tiefe_unter_gelaende": null,
       "ezg_km2": 216,
       "rekord_wert": null,
@@ -940,7 +992,6 @@
       "betreiber": "LANUV NRW",
       "url": "http://luadb.lds.nrw.de/LUA/hygon/pegel.php",
       "reihe": [
-        1.154,
         1.026,
         0.937,
         0.878,
@@ -969,7 +1020,62 @@
         3.069,
         2.483,
         2.059,
-        1.842
+        1.842,
+        1.795
+      ]
+    },
+    {
+      "nummer": "DESM_DENW2729100000100",
+      "name": "Menden 1 (Sieg)",
+      "messgroesse": "Abfluss",
+      "gewaesser": "Sieg",
+      "raum": "Sieg",
+      "kernraum": false,
+      "entfernung_km": 58,
+      "klasse": "NIEDRIG",
+      "trend": "FALLEND",
+      "trend_eigen": null,
+      "messwert": 26.417,
+      "einheit": "m³/s",
+      "gemessen_am": "2026-11-30",
+      "tiefe_unter_gelaende": null,
+      "ezg_km2": 2825,
+      "rekord_wert": null,
+      "rekord_art": null,
+      "rekord_datum": null,
+      "betreiber": "LANUV NRW",
+      "url": "http://luadb.lds.nrw.de/LUA/hygon/pegel.php",
+      "reihe": [
+        18.17,
+        16.741,
+        15.308,
+        13.607,
+        12.163,
+        11.193,
+        10.399,
+        9.833,
+        9.643,
+        8.841,
+        12.849,
+        17.593,
+        16.203,
+        13.069,
+        11.774,
+        19.408,
+        39.394,
+        129.3,
+        131.768,
+        218.07,
+        278.344,
+        160.738,
+        98.949,
+        66.384,
+        50.924,
+        42.031,
+        35.995,
+        30.991,
+        27.967,
+        26.417
       ]
     },
     {
@@ -994,8 +1100,6 @@
       "betreiber": "HLNUG",
       "url": "https://www.hlnug.de/messwerte/datenportal/messstelle/4/10/9688",
       "reihe": [
-        260.1,
-        260.07,
         260.08,
         260.08,
         260.14,
@@ -1025,60 +1129,6 @@
       ]
     },
     {
-      "nummer": "DESM_DENW2725910000100",
-      "name": "Eitorf (Sieg)",
-      "messgroesse": "Abfluss",
-      "gewaesser": "Sieg",
-      "raum": "Sieg",
-      "kernraum": false,
-      "entfernung_km": 48,
-      "klasse": "KEIN_NIEDRIGWASSER",
-      "trend": "FALLEND",
-      "trend_eigen": null,
-      "messwert": 13.123,
-      "einheit": "m³/s",
-      "gemessen_am": "2026-11-29",
-      "tiefe_unter_gelaende": null,
-      "ezg_km2": 1468,
-      "rekord_wert": null,
-      "rekord_art": null,
-      "rekord_datum": null,
-      "betreiber": "LANUV NRW",
-      "url": "http://luadb.lds.nrw.de/LUA/hygon/pegel.php",
-      "reihe": [
-        8.661,
-        7.601,
-        6.842,
-        6.227,
-        5.605,
-        5.203,
-        4.907,
-        4.654,
-        4.459,
-        4.18,
-        3.955,
-        4.418,
-        7.358,
-        6.811,
-        5.372,
-        4.664,
-        5.335,
-        17.111,
-        74.559,
-        76.903,
-        118.197,
-        152.226,
-        88.591,
-        54.537,
-        37.204,
-        28.185,
-        22.543,
-        18.349,
-        15.085,
-        13.123
-      ]
-    },
-    {
       "nummer": "DEGM_DENW070283813",
       "name": "LGD BN VENNE 2     ",
       "messgroesse": "Grundwasser",
@@ -1088,10 +1138,10 @@
       "entfernung_km": 49,
       "klasse": "KEIN_NIEDRIGWASSER",
       "trend": "KEINE_DATEN",
-      "trend_eigen": "FALLEND",
+      "trend_eigen": "GLEICHBLEIBEND",
       "messwert": 172.04,
       "einheit": "m. ü. NHN",
-      "gemessen_am": "2026-11-29",
+      "gemessen_am": "2026-11-30",
       "tiefe_unter_gelaende": 6.79,
       "ezg_km2": null,
       "rekord_wert": null,
@@ -1100,7 +1150,6 @@
       "betreiber": "Land NRW                                          ",
       "url": "https://www.elwasweb.nrw.de/",
       "reihe": [
-        172.07,
         172.07,
         172.07,
         172.07,
@@ -1126,6 +1175,7 @@
         172.04,
         172.05,
         172.05,
+        172.04,
         172.04,
         172.04,
         172.04,
@@ -1253,7 +1303,7 @@
       "trend_eigen": null,
       "messwert": 0.377,
       "einheit": "m³/s",
-      "gemessen_am": "2026-11-29",
+      "gemessen_am": "2026-11-30",
       "tiefe_unter_gelaende": null,
       "ezg_km2": 363,
       "rekord_wert": 0.051,
@@ -1262,7 +1312,6 @@
       "betreiber": "LfU RP",
       "url": "https://geodaten-wasser.rlp-umwelt.de/wasserstand/2520080500/hauptwerte",
       "reihe": [
-        0.369,
         0.357,
         0.345,
         0.336,
@@ -1291,61 +1340,8 @@
         0.428,
         0.403,
         0.396,
+        0.377,
         0.377
-      ]
-    },
-    {
-      "nummer": "DESM_DENW2729100000100",
-      "name": "Menden 1 (Sieg)",
-      "messgroesse": "Abfluss",
-      "gewaesser": "Sieg",
-      "raum": "Sieg",
-      "kernraum": false,
-      "entfernung_km": 58,
-      "klasse": "KEIN_NIEDRIGWASSER",
-      "trend": "FALLEND",
-      "trend_eigen": null,
-      "messwert": 27.967,
-      "einheit": "m³/s",
-      "gemessen_am": "2026-11-29",
-      "tiefe_unter_gelaende": null,
-      "ezg_km2": 2825,
-      "rekord_wert": null,
-      "rekord_art": null,
-      "rekord_datum": null,
-      "betreiber": "LANUV NRW",
-      "url": "http://luadb.lds.nrw.de/LUA/hygon/pegel.php",
-      "reihe": [
-        20.658,
-        18.17,
-        16.741,
-        15.308,
-        13.607,
-        12.163,
-        11.193,
-        10.399,
-        9.833,
-        9.643,
-        8.841,
-        12.849,
-        17.593,
-        16.203,
-        13.069,
-        11.774,
-        19.408,
-        39.394,
-        129.3,
-        131.768,
-        218.07,
-        278.344,
-        160.738,
-        98.949,
-        66.384,
-        50.924,
-        42.031,
-        35.995,
-        30.991,
-        27.967
       ]
     },
     {
@@ -1405,8 +1401,8 @@
   "verteilung_alle": {
     "EXTREM_NIEDRIG": 2,
     "SEHR_NIEDRIG": 2,
-    "NIEDRIG": 10,
-    "KEIN_NIEDRIGWASSER": 11,
+    "NIEDRIG": 12,
+    "KEIN_NIEDRIGWASSER": 9,
     "KEINE_DATEN": 2
   }
 }
